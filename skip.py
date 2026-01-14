@@ -25,7 +25,7 @@ def macro_loop():
             ui.write(ecodes.EV_KEY, ecodes.KEY_SPACE, 0)
 
             ui.syn()
-            time.sleep(0.05)  # velocidade (ajuste aqui)
+            time.sleep(0.03)  # velocidade (ajuste aqui)
         else:
             time.sleep(0.1)
 
