@@ -1,18 +1,14 @@
 # GSKIP
 
-GSKIP é um **macro de teclado para Wayland/Hyprland** que automatiza pressionamentos de teclas **F** e **Space**. A ativação/desativação é feita pressionando a tecla **P**.  
-
+GSKIP é um **macro de teclado para Wayland/Hyprland** que automatiza pressionamentos de teclas **F** e **Space**.
+A ativação/desativação é feita pressionando as teclas **ALT+K**.  
 Este projeto é pensado para **uso pessoal, educativo ou testes**, e funciona em sistemas Linux rodando Wayland (como Arch Linux + Hyprland).  
-
----
 
 ## Funcionalidades
 - Pressiona **F** e **Space** repetidamente de forma automática
-- Ativado/desativado pela tecla **P**
+- Ativado/desativado pela tecla **ALT+K**
 - Compatível com Wayland/Hyprland usando `evdev` + `uinput`
 - Ajuste fácil da velocidade no código (`time.sleep()`)
-
----
 
 ## Instalação
 1. Instale dependências:
@@ -27,7 +23,7 @@ ls /dev/input/by-id/
 Execute como root (necessário para captura e envio de teclas):
 sudo python macro.py
 
-- Pressione P para ligar/desligar o macro
+- Pressione ALT+K para ligar/desligar o macro
 - Pressione Ctrl + C para parar o script
 
 Ajuste o time.sleep() no código para controlar a velocidade do macro.
